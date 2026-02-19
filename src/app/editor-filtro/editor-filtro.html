@@ -1,6 +1,6 @@
 <div class="card-grafica">
   <div class="canvas-preview">
-    <img [style.filter]="filtroScss()" src="assets/img/paisaje.jpg" alt="Imagen Proceso">
+    <img [style.filter]="filtroScss()" src="https://picsum.photos/id/10/600/400" alt="Imagen Proceso">
     <div class="controles">
       <label> Brillo : {{brillo()}}</label>
       <input type="range" min="0" max="200" (input)="actualizar('brillo', $event)">
@@ -8,6 +8,7 @@
       <input type="range" min="0" max="200" (input)="actualizar('contraste', $event)">
       <label> Pixel : {{blur()}}</label>
       <input type="range" min="0" max="20" (input)="actualizar('blur', $event)">
+      <button (click)="alternarAntiguo()"> {{antiguo()? 'Quitar efecto': 'Aplicar efecto'}}</button>
     </div>
   </div>
 </div>
